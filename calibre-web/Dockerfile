@@ -69,7 +69,7 @@ ENV \
 # metadata read out of an uploaded book, and the comic and Kobo support are all
 # in here. Version ranges are upstream's own, from the same file the extra is
 # built out of.
-ARG CALIBRE_WEB_VERSION="0.6.27"
+ARG CALIBRE_WEB_VERSION="0.6.28"
 RUN \
     apt-get update \
     \
