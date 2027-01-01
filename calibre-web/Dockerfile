@@ -1,4 +1,4 @@
-ARG BUILD_FROM=ghcr.io/hassio-addons/debian-base:9.6.0
+ARG BUILD_FROM=ghcr.io/hassio-addons/debian-base:9.7.0
 
 # Calibre-Web reads a library, it does not convert one. Everything this app can
 # do with a book that is not simply handing it over, the "Convert" button, the
@@ -139,7 +139,7 @@ RUN \
     && apt-get install -y --no-install-recommends \
         ghostscript=10.05.1~dfsg-1+deb13u3 \
         libmagic1t64=1:5.46-5 \
-        libmagickwand-7.q16-10=8:7.1.1.43+dfsg1-1+deb13u15 \
+        libmagickwand-7.q16-10=8:7.1.1.43+dfsg1-1+deb13u16 \
         nginx=1.26.3-3+deb13u12 \
         python3=3.13.5-1 \
         sqlite3=3.46.1-7+deb13u2 \
