@@ -54,11 +54,11 @@ fi
 # file of its own by default, inside a folder that is part of every backup.
 log_level=20
 case "$(bashio::string.lower "$(bashio::config 'log_level' 'info')")" in
-    trace|debug)        log_level=10 ;;
-    info|notice)        log_level=20 ;;
-    warning)            log_level=30 ;;
-    error)              log_level=40 ;;
-    fatal)              log_level=50 ;;
+    trace | debug) log_level=10 ;;
+    info | notice) log_level=20 ;;
+    warning) log_level=30 ;;
+    error) log_level=40 ;;
+    fatal) log_level=50 ;;
 esac
 
 sqlite3 "${DATABASE}" \
